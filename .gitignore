@@ -1,20 +1,18 @@
-# ---- Python ----
-backend/__pycache__/
-backend/app/__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# Python
 venv/
+__pycache__/
+*.pyc
+
+# Backend
+backend/app/__pycache__/
 backend/.env
 
-# ---- Node / React ----
+# Node / React
 frontend/node_modules/
 frontend/build/
 frontend/.env
-frontend/package-lock.json
 
-# ---- VS Code / System ----
+# System
 .vscode/
-.idea/
 .DS_Store
 Thumbs.db
